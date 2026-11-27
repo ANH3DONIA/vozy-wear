@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vozy</string>
+    <string name="tile_label">Vozy · Captura rápida</string>
+    <string name="tile_description">Graba ideas y marca momentos clave en 1 toque</string>
+</resources>
